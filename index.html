@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fiscal — Archivo y copia de seguridad en Google Drive</title>
+    <style>
+      :root { color-scheme: light dark; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      body { max-width: 720px; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6; }
+      header { border-bottom: 1px solid #cbd5e1; padding-bottom: 1rem; margin-bottom: 2rem; }
+      h1 { font-size: 1.75rem; margin: 0 0 .25rem; }
+      .sub { color: #64748b; margin: 0; }
+      a { color: #0f766e; }
+      footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #cbd5e1; font-size: .9rem; color: #64748b; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Fiscal</h1>
+      <p class="sub">Herramienta privada de contabilidad, archivo documental y copia de seguridad cifrada</p>
+    </header>
+    <main>
+      <p>
+        <strong>Fiscal</strong> es una aplicación de uso estrictamente privado ejecutada por su titular
+        para la llevanza de libros contables, archivo ordenado de justificantes y generación de copias
+        de seguridad cifradas en su propia cuenta de Google Drive.
+      </p>
+      <h2>Qué hace la integración con Google Drive</h2>
+      <ul>
+        <li>Utiliza exclusivamente el ámbito restringido <code>https://www.googleapis.com/auth/drive.file</code>.</li>
+        <li>Solo crea, lee y actualiza la carpeta de la aplicación y los ficheros que ella misma ha creado.</li>
+        <li>No accede al resto de documentos, correos ni contactos del usuario.</li>
+        <li>Las copias de seguridad de restauración se cifran de extremo a extremo antes de subirse.</li>
+        <li>El usuario puede revocar el acceso en cualquier momento desde la propia aplicación o desde los ajustes de seguridad de su cuenta de Google.</li>
+      </ul>
+      <p>
+        Consulta la <a href="/privacidad">Política de Privacidad</a> para más detalle sobre el tratamiento de datos.
+      </p>
+    </main>
+    <footer>
+      <a href="/privacidad">Política de Privacidad</a> · Contacto: <a href="mailto:j24fran@gmail.com">j24fran@gmail.com</a>
+    </footer>
+  </body>
+</html>
